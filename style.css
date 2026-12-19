@@ -1,0 +1,335 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    /* background-color: black; */
+    background-image: url(bg1.jpg);
+    background-size: scale(11.25em);
+    background-position: center center;
+    height: 85vh;
+    background-size: cover;
+    /* background-size: max(1200px,100vw); */
+    background-repeat: no-repeat;
+}
+
+.main .box {
+    position: absolute;
+    top: 0;
+    height: 85vh;
+    width: 100%;
+    background-image: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0, rgba(0, 0, 0, 0) 60%, rgba(0, 0, 0, 0.8) 100%);
+    /* copied exactly linear gradient code from netflix site */
+}
+
+.gradient {
+    /* TO make text visible on background image  diming image*/
+    background-color: black;
+    opacity: 0.5;
+    position: absolute;
+    top: 0;
+    height: 85vh;
+    width: 100%;
+}
+
+nav {
+    /* background-color: aqua; */
+    /* just add bgcolor to check */
+    display: flex;
+    height: 100px;
+    max-width: 75vw;
+    margin: auto;
+    /* padding: 15px; */
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    z-index: 5;
+}
+
+nav img {
+    width: 150px;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    height: calc(100% - 100px);
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    color: white;
+    position: relative;
+    z-index: 5;
+    gap: 25px;
+    font-size: 1rem;
+    /* 1rem is 16px */
+    /* we can use extentions to check details of font on a website */
+    font-family: sans-serif;
+}
+
+.hero> :nth-child(1) {
+    font-size: 3em;
+    /* using em unit because i want to adjust fon't together in media querie */
+    font-weight: 1000;
+}
+
+.hero> :nth-child(2) {
+    font-size: 1.5em;
+}
+
+.hero> :nth-child(3) {
+    font-size: 1.25em;
+}
+
+.btn {
+    padding: 10px 16px;
+    font-weight: 400;
+    background-color: white;
+    color: white;
+    background-color: rgba(248, 243, 243, 0.021);
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.btn-red {
+    background-color: rgb(229, 9, 20);
+    font-size: 1.5rem;
+}
+
+.btn-red-s {
+    background-color: rgb(229, 9, 20);
+    font-size: 0.875rem;
+    padding: 4px 16px;
+}
+
+.main input {
+    padding: 15px 100px 10px 15px;
+    width: 20vw;
+    color: white;
+    font-size: 1rem;
+    border-radius: 4px;
+    background-color: rgba(23, 23, 23, 0.7);
+    border: 1px solid rgba(246, 238, 238, 0.5);
+
+}
+
+.sepration {
+    height: 8px;
+    background-color: rgb(46, 44, 44);
+    position: relative;
+    z-index: 5;
+}
+
+.hero-buttons {
+    /* display: flex; */
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    position: relative;
+}
+
+select {
+    background-color: rgba(23, 23, 23, 0.466);
+    color: white;
+    padding: 3px 6px 3px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+nav div>svg {
+    color: white;
+    top: 23px;
+    position: relative;
+    left: 25px;
+    top: 4px;
+}
+
+section {
+    display: flex;
+    justify-content: space-between;
+    max-width: 78vw;
+    margin: auto;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 30px;
+    font-family: sans-serif;
+}
+
+.secq {
+    position: relative;
+}
+
+.secq img {
+    position: relative;
+    z-index: 5;
+    height: 450px;
+}
+
+section video {
+    position: absolute;
+    top: 90px;
+    right: 85px;
+    height: 245px;
+}
+
+section>div>div:first-child {
+    font-size: 3em;
+    font-weight: 1000;
+    padding-bottom: 15px;
+}
+
+
+section>div>div:nth-child(2) {
+    font-size: 1.5em;
+}
+
+/* macvideo not adjusted so doing it alone */
+.third video {
+    position: absolute;
+    /* height: 250px; */
+    width: 390px;
+    top: 40px;
+    right: 105px;
+}
+
+
+/* just to make sign in and language always in a line */
+.two {
+    flex: none;
+}
+
+/* Adding box over millie's picture */
+.milliedownload {
+    display: flex;
+    position: relative;
+    z-index: 20;
+    left: 115px;
+    bottom: 150px;
+    text-align: center;
+    width: 350px;
+    height: 80px;
+    padding: 10px;
+    background-color: black;
+    border: 2px solid rgba(128, 128, 128, 0.7);
+    box-shadow: 0 0 2em 0 rgb(0, 0, 0);
+    border-radius: 0.75rem;
+    font-size: 1rem;
+}
+
+.milliedownload img {
+    height: 78px;
+    justify-content: center;
+}
+
+.milliedownload span {
+    color: blue;
+    font-size: 0.875rem;
+}
+
+/* customising FAQs */
+
+.faq {
+    background: black;
+    color: white;
+    flex-direction: column;
+}
+
+.faq h2 {
+    text-align: center;
+    font-weight: 1000;
+    font-size: 3em;
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+
+.faqbox:hover {
+    background-color: #414141;
+    color: white;
+}
+
+.faqbox svg {
+    color: white;
+}
+
+.faqbox {
+    transition: all 1s ease-out;
+    font-size: 1.5em;
+    display: flex;
+    justify-content: space-between;
+    background-color: #2d2d2d;
+    text-align: left;
+    padding: 24px;
+    width: 60vw;
+    margin: 5px auto;
+    cursor: pointer;
+}
+
+/* using media queries to make size resposive */
+
+@media screen and (max-width:1100px) {
+    .main {
+        height: 60vh;
+        /* scale: 0.8; */
+    }
+
+    .main input {
+        width: 250px;
+        /* margin: 0; */
+    }
+
+    .btn-red {
+        scale: 0.8;
+    }
+
+    select {
+        width: 40px;
+    }
+
+    .hero {
+        font-size: 0.7rem;
+        font-weight: 300;
+        padding: 0 50px;
+    }
+
+    .hero :first-child {
+        font-weight: 700;
+    }
+
+    nav img {
+        width: 100px;
+    }
+
+    section {
+        flex-wrap: wrap;
+        text-align: center;
+        font-size: 0.7rem;
+    }
+
+    section>div>div:first-child {
+        font-weight: 700;
+    }
+
+    .secq {
+        scale: 0.65;
+    }
+
+    .second {
+        flex-direction: column-reverse;
+        align-content: center;
+        /* as we apply flex-direction:column-reverse image and text move away, we needed to use align-content as main axis change and we need to use align-content for multiple item instead of align-items, put in section directly, wrap bhi nahi ho rha h*/
+       }
+
+       .forth{
+        flex-direction: column-reverse;
+        align-content: center;
+       }
+    }
